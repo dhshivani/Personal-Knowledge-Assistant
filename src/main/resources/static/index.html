@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Personal Knowledge Assistant</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Personal Knowledge Assistant</h1>
+
+      <p class="subtitle">Upload a PDF and ask questions using AI.</p>
+
+      <div class="section">
+        <h2>Upload PDF</h2>
+
+        <input type="file" id="pdfFile" />
+
+        <button id="uploadBtn">Upload PDF</button>
+
+        <div id="statusMessage"></div>
+      </div>
+
+      <div class="section">
+        <h2 id="documentsHeader" class="documents-header">
+          📂 Uploaded Documents <span id="documentCount"></span> ▼
+        </h2>
+
+        <div id="documentsList"></div>
+      </div>
+
+      <div class="section">
+        <h2>Ask AI</h2>
+
+        <input type="text" id="question" placeholder="Enter your question" />
+
+        <button id="askBtn">Ask AI</button>
+
+        <div id="questionStatus"></div>
+      </div>
+
+      <div class="section">
+        <h2>Answer</h2>
+
+        <p id="loadingMessage"></p>
+
+        <div id="answer"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
