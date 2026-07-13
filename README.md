@@ -148,49 +148,6 @@ src
         application.properties
 ```
 
----
-
-## ⚙️ Installation
-
-### Clone the repository
-
-```bash
-git clone https://github.com/yourusername/personal-knowledge-assistant.git
-```
-
-### Open the project
-
-Open the project using VS Code or IntelliJ IDEA.
-
-### Configure MySQL
-
-Update your `application.properties`.
-
-```properties
-spring.datasource.url=jdbc:mysql://localhost:3306/personal_knowledge_assistant
-spring.datasource.username=YOUR_USERNAME
-spring.datasource.password=YOUR_PASSWORD
-
-spring.jpa.hibernate.ddl-auto=update
-```
-
-### Configure Gemini API
-
-Add your Gemini API key inside the application configuration.
-
-### Run the project
-
-```bash
-mvn spring-boot:run
-```
-
-Open:
-
-```
-http://localhost:8080
-```
-
----
 
 ## 🔮 Future Improvements
 
